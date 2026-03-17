@@ -1,16 +1,224 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { Link } from "react-router-dom";
+import { Button } from "@/components/ui/button";
+import SectionReveal from "@/components/SectionReveal";
+import heroBg from "@/assets/hero-bg.jpg";
+import founderImg from "@/assets/founder.jpg";
+import caseStudy1 from "@/assets/case-study-1.jpg";
+import caseStudy2 from "@/assets/case-study-2.jpg";
+import caseStudy3 from "@/assets/case-study-3.jpg";
+import { ArrowRight } from "lucide-react";
 
-// IMPORTANT: Fully REPLACE this with your own code
-const PlaceholderIndex = () => {
-  // PLACEHOLDER: Replace this entire return statement with the user's app.
-  // The inline background color is intentionally not part of the design system.
+const services = [
+  { num: "01", title: "Content Production", desc: "Professional video and photo production for social media and brand content." },
+  { num: "02", title: "Monthly Content Engine", desc: "A recurring content system to consistently grow your brand and audience." },
+  { num: "03", title: "Social Media Growth", desc: "Strategy, editing, and optimization to grow your digital presence." },
+  { num: "04", title: "Brand Launch", desc: "Full brand strategy, video, launch content, and social media setup." },
+  { num: "05", title: "Event Media Coverage", desc: "Professional event coverage with interviews, highlights, and recaps." },
+];
+
+const authorityPoints = [
+  "Founded by an Olympic medalist",
+  "Proven experience growing large digital audiences",
+  "Professional media production",
+  "Strategic storytelling for modern platforms",
+  "Built to grow attention and revenue",
+];
+
+const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center" style={{ backgroundColor: '#fcfbf8' }}>
-      <img data-lovable-blank-page-placeholder="REMOVE_THIS" src="/placeholder.svg" alt="Your app will live here!" />
+    <div className="grain-overlay">
+      {/* Hero */}
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0">
+          <img src={heroBg} alt="Media production" className="w-full h-full object-cover grayscale opacity-30" />
+          <div className="absolute inset-0 bg-gradient-radial from-transparent via-background/60 to-background" />
+          <div className="absolute inset-0 bg-background/40" />
+        </div>
+        <div className="relative container mx-auto px-6 py-32 text-center">
+          <SectionReveal>
+            <p className="section-label mb-8">Vanriel Media</p>
+          </SectionReveal>
+          <SectionReveal delay={0.1}>
+            <h1 className="display-heading text-[clamp(2.5rem,12vw,10rem)] mb-8">
+              Content That<br />Builds Brands
+            </h1>
+          </SectionReveal>
+          <SectionReveal delay={0.2}>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-12 leading-relaxed">
+              Vanriel Media helps athletes, entrepreneurs, and businesses grow their brand with strategic media production, social storytelling, and audience growth.
+            </p>
+          </SectionReveal>
+          <SectionReveal delay={0.3}>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Button variant="hero" size="lg" asChild>
+                <Link to="/book">Book a Strategy Call</Link>
+              </Button>
+              <Button variant="hero-outline" size="lg" asChild>
+                <Link to="/services">View Our Services</Link>
+              </Button>
+            </div>
+          </SectionReveal>
+        </div>
+      </section>
+
+      {/* Authority */}
+      <section className="py-[20vh] border-t border-border">
+        <div className="container mx-auto px-6">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-16">
+            <SectionReveal className="lg:col-span-4">
+              <p className="section-label mb-4">01 / Why Vanriel</p>
+              <h2 className="font-display font-black text-4xl md:text-5xl tracking-[-0.03em] leading-[1.1]">
+                The Olympian Edge
+              </h2>
+            </SectionReveal>
+            <div className="lg:col-span-8">
+              {authorityPoints.map((point, i) => (
+                <SectionReveal key={i} delay={i * 0.08}>
+                  <div className="border-t border-border/50 py-6 flex items-center gap-6 group">
+                    <div className="w-3 h-3 border border-foreground/30 rotate-45 group-hover:bg-foreground/20 transition-colors flex-shrink-0" />
+                    <p className={`text-xl md:text-2xl font-display font-bold tracking-[-0.02em] ${i === 0 ? "text-foreground" : "text-muted-foreground"}`}>
+                      {point}
+                    </p>
+                  </div>
+                </SectionReveal>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Who We Help */}
+      <section className="py-[20vh] border-t border-border">
+        <div className="container mx-auto px-6">
+          <SectionReveal>
+            <p className="section-label mb-4">02 / Who We Help</p>
+            <h2 className="font-display font-black text-4xl md:text-5xl tracking-[-0.03em] leading-[1.1] mb-16">
+              Built for Performers
+            </h2>
+          </SectionReveal>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {[
+              { title: "Athletes", desc: "Build your personal brand, grow your audience, and attract sponsorship opportunities." },
+              { title: "Entrepreneurs", desc: "Turn your expertise into content that builds authority and attracts customers." },
+              { title: "Businesses", desc: "Scale your brand with high-quality media and social storytelling." },
+            ].map((item, i) => (
+              <SectionReveal key={i} delay={i * 0.1}>
+                <div className="card-highlight bg-card p-10 hover:bg-secondary/50 transition-colors duration-500">
+                  <div className="w-10 h-10 border border-foreground/20 flex items-center justify-center mb-6">
+                    <span className="text-xs font-bold font-display">{String(i + 1).padStart(2, "0")}</span>
+                  </div>
+                  <h3 className="font-display font-black text-2xl tracking-[-0.02em] mb-4">{item.title}</h3>
+                  <p className="text-muted-foreground leading-relaxed">{item.desc}</p>
+                </div>
+              </SectionReveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Services Preview */}
+      <section className="py-[20vh] border-t border-border">
+        <div className="container mx-auto px-6">
+          <SectionReveal>
+            <p className="section-label mb-4">03 / Services</p>
+            <h2 className="font-display font-black text-4xl md:text-5xl tracking-[-0.03em] leading-[1.1] mb-16">
+              What We Do
+            </h2>
+          </SectionReveal>
+          {services.map((service, i) => (
+            <SectionReveal key={i} delay={i * 0.06}>
+              <Link to="/services" className="group border-t border-border/50 py-8 grid grid-cols-12 gap-4 items-center hover:bg-secondary/30 transition-all duration-500 px-4 -mx-4">
+                <span className="col-span-2 md:col-span-1 text-muted-foreground font-mono text-sm">{service.num}</span>
+                <span className="col-span-6 md:col-span-5 text-xl md:text-2xl font-display font-bold uppercase tracking-[-0.02em]">{service.title}</span>
+                <span className="hidden md:block col-span-4 text-muted-foreground text-sm">{service.desc}</span>
+                <span className="col-span-4 md:col-span-2 flex justify-end">
+                  <ArrowRight className="w-5 h-5 text-muted-foreground group-hover:text-foreground group-hover:translate-x-2 transition-all duration-300" />
+                </span>
+              </Link>
+            </SectionReveal>
+          ))}
+        </div>
+      </section>
+
+      {/* Portfolio Preview */}
+      <section className="py-[20vh] border-t border-border">
+        <div className="container mx-auto px-6">
+          <SectionReveal>
+            <p className="section-label mb-4">04 / Work</p>
+            <h2 className="font-display font-black text-4xl md:text-5xl tracking-[-0.03em] leading-[1.1] mb-16">
+              Selected Work
+            </h2>
+          </SectionReveal>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {[caseStudy1, caseStudy2, caseStudy3].map((img, i) => (
+              <SectionReveal key={i} delay={i * 0.1}>
+                <Link to="/case-studies" className="group relative overflow-hidden block aspect-[4/3]">
+                  <img src={img} alt={`Case study ${i + 1}`} className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" />
+                  <div className="absolute inset-0 bg-background/40 group-hover:bg-background/20 transition-colors duration-500" />
+                </Link>
+              </SectionReveal>
+            ))}
+          </div>
+          <SectionReveal delay={0.3}>
+            <div className="text-center mt-12">
+              <Button variant="hero-outline" size="lg" asChild>
+                <Link to="/case-studies">View Case Studies</Link>
+              </Button>
+            </div>
+          </SectionReveal>
+        </div>
+      </section>
+
+      {/* Founder */}
+      <section className="py-[20vh] border-t border-border">
+        <div className="container mx-auto px-6">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-0 lg:gap-0 items-center">
+            <SectionReveal className="lg:col-span-7 relative">
+              <img src={founderImg} alt="Founder of Vanriel Media" className="w-full aspect-[3/4] object-cover grayscale" />
+            </SectionReveal>
+            <SectionReveal delay={0.2} className="lg:col-span-5 bg-background p-8 md:p-12 lg:-ml-24 relative z-10">
+              <p className="section-label mb-4">05 / Founder</p>
+              <h2 className="font-display font-black text-3xl md:text-4xl tracking-[-0.03em] leading-[1.1] mb-6">
+                Meet the Founder
+              </h2>
+              <p className="text-muted-foreground leading-relaxed mb-8">
+                Vanriel Media was founded by an Olympic medalist with experience in business consulting and digital media. After building large audiences across multiple platforms, the mission became helping athletes, entrepreneurs, and businesses build powerful brands through media and storytelling.
+              </p>
+              <Button variant="hero-outline" asChild>
+                <Link to="/about">Learn More</Link>
+              </Button>
+            </SectionReveal>
+          </div>
+        </div>
+      </section>
+
+      {/* Final CTA */}
+      <section className="py-[20vh] border-t border-border">
+        <div className="container mx-auto px-6 text-center">
+          <SectionReveal>
+            <h2 className="display-heading text-[clamp(2rem,8vw,6rem)] mb-8">
+              Build Your Brand<br />With Powerful Media
+            </h2>
+          </SectionReveal>
+          <SectionReveal delay={0.1}>
+            <p className="text-lg text-muted-foreground max-w-xl mx-auto mb-12">
+              We apply Olympic-level discipline to your brand's media engine.
+            </p>
+          </SectionReveal>
+          <SectionReveal delay={0.2}>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Button variant="hero" size="lg" asChild>
+                <Link to="/book">Book a Strategy Call</Link>
+              </Button>
+              <Button variant="hero-outline" size="lg" asChild>
+                <Link to="/book">Get a Quote</Link>
+              </Button>
+            </div>
+          </SectionReveal>
+        </div>
+      </section>
     </div>
   );
 };
-
-const Index = PlaceholderIndex;
 
 export default Index;
