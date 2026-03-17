@@ -7,27 +7,17 @@ interface SectionRevealProps {
   delay?: number;
 }
 
-const sectionVariants = {
-  hidden: { opacity: 0, y: 40 },
-  visible: (delay: number) => ({
-    opacity: 1,
-    y: 0,
-    transition: {
-      duration: 0.8,
-      delay,
-      ease: [0.16, 1, 0.3, 1],
-    },
-  }),
-};
-
 const SectionReveal = ({ children, className = "", delay = 0 }: SectionRevealProps) => {
   return (
     <motion.div
-      variants={sectionVariants}
-      initial="hidden"
-      whileInView="visible"
+      initial={{ opacity: 0, y: 40 }}
+      whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-100px" }}
-      custom={delay}
+      transition={{
+        duration: 0.8,
+        delay,
+        ease: [0.16, 1, 0.3, 1] as [number, number, number, number],
+      }}
       className={className}
     >
       {children}
