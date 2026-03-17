@@ -1,0 +1,120 @@
+import { Link } from "react-router-dom";
+import { Button } from "@/components/ui/button";
+import SectionReveal from "@/components/SectionReveal";
+import { ArrowRight } from "lucide-react";
+
+const services = [
+  {
+    num: "01",
+    title: "Content Shoot Day",
+    price: "$2,000 – $5,000",
+    desc: "A professional content production session designed to give you weeks of high-quality social media content.",
+    includes: ["Professional video production", "Photography", "Short-form video edits", "Social media ready clips"],
+  },
+  {
+    num: "02",
+    title: "Monthly Content Engine",
+    price: "$2,500 – $6,000/mo",
+    desc: "A recurring content system designed to consistently grow your brand and audience.",
+    includes: ["Monthly content shoot", "Short-form video editing", "Posting strategy", "Analytics reporting"],
+  },
+  {
+    num: "03",
+    title: "Social Media Growth Management",
+    price: "$2,000 – $5,000/mo",
+    desc: "Full-service social media management to grow your digital presence.",
+    includes: ["Content strategy", "Editing", "Growth optimization", "Brand positioning"],
+  },
+  {
+    num: "04",
+    title: "Brand Launch Package",
+    price: "$5,000 – $12,000",
+    desc: "Everything you need to launch a powerful brand from the ground up.",
+    includes: ["Brand strategy", "Brand video", "Launch content", "Social media setup"],
+  },
+  {
+    num: "05",
+    title: "Event Media Coverage",
+    price: "$3,000 – $10,000",
+    desc: "Professional coverage that captures the energy and impact of your event.",
+    includes: ["Event video coverage", "Interviews", "Highlight clips", "Promotional recap content"],
+  },
+];
+
+const ServicesPage = () => {
+  return (
+    <div className="grain-overlay pt-16">
+      {/* Header */}
+      <section className="py-[15vh] border-b border-border">
+        <div className="container mx-auto px-6">
+          <SectionReveal>
+            <p className="section-label mb-4">Services</p>
+            <h1 className="display-heading text-[clamp(2.5rem,8vw,7rem)] mb-6">Our Services</h1>
+          </SectionReveal>
+          <SectionReveal delay={0.1}>
+            <p className="text-lg text-muted-foreground max-w-2xl leading-relaxed">
+              Vanriel Media provides strategic media production and brand growth services for athletes, entrepreneurs, and businesses.
+            </p>
+          </SectionReveal>
+        </div>
+      </section>
+
+      {/* Services */}
+      {services.map((service, i) => (
+        <section key={i} className="border-b border-border">
+          <div className="container mx-auto px-6 py-[10vh]">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+              <SectionReveal className="lg:col-span-7">
+                <div className="flex items-start gap-6 mb-6">
+                  <span className="text-muted-foreground font-mono text-sm mt-2">{service.num}</span>
+                  <div>
+                    <h2 className="font-display font-black text-3xl md:text-4xl tracking-[-0.03em] mb-2">{service.title}</h2>
+                    <p className="text-xl font-mono tabular-nums text-muted-foreground">{service.price}</p>
+                  </div>
+                </div>
+                <p className="text-muted-foreground leading-relaxed mb-8 max-w-lg">{service.desc}</p>
+                <Button variant="hero-outline" asChild>
+                  <Link to="/book" className="gap-3">
+                    Get a Quote <ArrowRight className="w-4 h-4" />
+                  </Link>
+                </Button>
+              </SectionReveal>
+              <SectionReveal delay={0.15} className="lg:col-span-5">
+                <p className="section-label mb-6">Includes</p>
+                <ul className="space-y-4">
+                  {service.includes.map((item, j) => (
+                    <li key={j} className="flex items-center gap-4 text-foreground/80">
+                      <div className="w-2 h-2 bg-foreground/30 rotate-45 flex-shrink-0" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </SectionReveal>
+            </div>
+          </div>
+        </section>
+      ))}
+
+      {/* CTA */}
+      <section className="py-[20vh]">
+        <div className="container mx-auto px-6 text-center">
+          <SectionReveal>
+            <h2 className="display-heading text-[clamp(2rem,6vw,5rem)] mb-8">Ready to Start?</h2>
+          </SectionReveal>
+          <SectionReveal delay={0.1}>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Button variant="hero" size="lg" asChild>
+                <Link to="/book">Book a Strategy Call</Link>
+              </Button>
+              <Button variant="hero-outline" size="lg" asChild>
+                <Link to="/book">Get a Quote</Link>
+              </Button>
+            </div>
+          </SectionReveal>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+export default ServicesPage;
