@@ -160,6 +160,14 @@ const Index = () => {
               </Link>
             </SectionReveal>
           ))}
+          <SectionReveal delay={0.4}>
+            <div className="text-center mt-16">
+              <p className="text-muted-foreground mb-6">Not sure which service is right for you?</p>
+              <Button variant="hero" size="lg" asChild>
+                <Link to="/book">Book a Strategy Call</Link>
+              </Button>
+            </div>
+          </SectionReveal>
         </div>
       </section>
 
