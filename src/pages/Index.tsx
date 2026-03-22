@@ -61,6 +61,26 @@ const Index = () => {
         </div>
       </section>
 
+      {/* Social Proof Stats */}
+      <section className="border-t border-border py-12">
+        <div className="container mx-auto px-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            {[
+              { stat: "200K+", label: "Social Followers" },
+              { stat: "Olympic", label: "Athlete & Coach" },
+              { stat: "Fortune 100", label: "Consulting Experience" },
+            ].map((item, i) => (
+              <SectionReveal key={i} delay={i * 0.1}>
+                <div className="flex flex-col items-center gap-2">
+                  <span className="font-display font-black text-3xl md:text-4xl tracking-[-0.03em]">{item.stat}</span>
+                  <span className="text-sm uppercase tracking-[0.15em] text-muted-foreground font-bold">{item.label}</span>
+                </div>
+              </SectionReveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Authority */}
       <section className="py-[20vh] border-t border-border">
         <div className="container mx-auto px-6">
@@ -74,11 +94,14 @@ const Index = () => {
             <div className="lg:col-span-8">
               {authorityPoints.map((point, i) => (
                 <SectionReveal key={i} delay={i * 0.08}>
-                  <div className="border-t border-border/50 py-6 flex items-center gap-6 group">
-                    <div className="w-3 h-3 border border-foreground/30 rotate-45 group-hover:bg-foreground/20 transition-colors flex-shrink-0" />
-                    <p className={`text-xl md:text-2xl font-display font-bold tracking-[-0.02em] ${i === 0 ? "text-foreground" : "text-muted-foreground"}`}>
-                      {point}
-                    </p>
+                  <div className="border-t border-border/50 py-6 group">
+                    <div className="flex items-center gap-6">
+                      <div className="w-3 h-3 border border-foreground/30 rotate-45 group-hover:bg-foreground/20 transition-colors flex-shrink-0" />
+                      <p className={`text-xl md:text-2xl font-display font-bold tracking-[-0.02em] ${i === 0 ? "text-foreground" : "text-muted-foreground"}`}>
+                        {point.title}
+                      </p>
+                    </div>
+                    <p className="text-sm text-muted-foreground leading-relaxed mt-3 ml-9">{point.desc}</p>
                   </div>
                 </SectionReveal>
               ))}
