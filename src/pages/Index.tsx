@@ -12,7 +12,7 @@ const services = [
   { num: "01", title: "Content Shoot Day", desc: "One focused shoot day that gives you weeks of professional content across every platform." },
   { num: "02", title: "Monthly Content Engine", desc: "A done-for-you content system that keeps your brand growing every single month." },
   { num: "03", title: "Social Media Growth", desc: "Full account management built to grow your following and turn attention into opportunity." },
-  { num: "04", title: "Brand Launch", desc: "Everything you need to launch your brand the right way from day one." },
+  { num: "04", title: "Brand Launch Package", desc: "Everything you need to launch your brand the right way from day one." },
   { num: "05", title: "Event Media Coverage", desc: "Professional coverage that turns your event into content that keeps working long after the day is over." },
 ];
 
