@@ -9,11 +9,11 @@ import caseStudy3 from "@/assets/case-study-3.jpg";
 import { ArrowRight } from "lucide-react";
 
 const services = [
-  { num: "01", title: "Content Production", desc: "Professional video and photo production for social media and brand content." },
-  { num: "02", title: "Monthly Content Engine", desc: "A recurring content system to consistently grow your brand and audience." },
-  { num: "03", title: "Social Media Growth", desc: "Strategy, editing, and optimization to grow your digital presence." },
-  { num: "04", title: "Brand Launch", desc: "Full brand strategy, video, launch content, and social media setup." },
-  { num: "05", title: "Event Media Coverage", desc: "Professional event coverage with interviews, highlights, and recaps." },
+  { num: "01", title: "Content Production", desc: "One focused shoot day that gives you weeks of professional content across every platform." },
+  { num: "02", title: "Monthly Content Engine", desc: "A done-for-you content system that keeps your brand growing every single month." },
+  { num: "03", title: "Social Media Growth", desc: "Full account management built to grow your following and turn attention into opportunity." },
+  { num: "04", title: "Brand Launch", desc: "Everything you need to launch your brand the right way from day one." },
+  { num: "05", title: "Event Media Coverage", desc: "Professional coverage that turns your event into content that keeps working long after the day is over." },
 ];
 
 const authorityPoints = [
