@@ -205,7 +205,7 @@ const Index = () => {
                 Meet the Founder
               </h2>
               <p className="text-muted-foreground leading-relaxed mb-8">
-                I'm Fitzroy Dunkley, a Jamaican Olympic Silver Medalist, LSU alumnus, and founder of Vanriel Media. I spent years competing at the highest level representing Jamaica and Puma on the world stage. When my athletic career ended, I took everything I learned about performance, discipline, and storytelling and applied it to building brands online. I've grown my own audience to 100K+ followers, consulted for Fortune 100 companies, and hosted Roots and Records, a podcast covering track, culture, and everything in between. I built Vanriel Media because I know what athletes and entrepreneurs need: not just content, but content that actually moves the needle.
+                I'm Fitzroy Dunkley, a Jamaican Olympic Silver Medalist, LSU alumnus, and founder of Vanriel Media. I spent years competing at the highest level representing Jamaica and Puma on the world stage. When my athletic career ended, I took everything I learned about performance, discipline, and storytelling and applied it to building brands online. I've grown my own audience to 200K+ followers, consulted for Fortune 100 companies, and hosted Roots and Records, a podcast covering track, culture, and everything in between. I built Vanriel Media because I know what athletes and entrepreneurs need: not just content, but content that actually moves the needle.
               </p>
               <Button variant="hero-outline" asChild>
                 <Link to="/book">Book a Strategy Call</Link>
