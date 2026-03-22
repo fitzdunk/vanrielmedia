@@ -1,6 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
+import vmLogo from "@/assets/VM_logo.png";
 import { motion, AnimatePresence } from "framer-motion";
 
 const navLinks = [
