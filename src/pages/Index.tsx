@@ -9,7 +9,7 @@ import caseStudy3 from "@/assets/case-study-3.jpg";
 import { ArrowRight } from "lucide-react";
 
 const services = [
-  { num: "01", title: "Content Production", desc: "One focused shoot day that gives you weeks of professional content across every platform." },
+  { num: "01", title: "Content Shoot Day", desc: "One focused shoot day that gives you weeks of professional content across every platform." },
   { num: "02", title: "Monthly Content Engine", desc: "A done-for-you content system that keeps your brand growing every single month." },
   { num: "03", title: "Social Media Growth", desc: "Full account management built to grow your following and turn attention into opportunity." },
   { num: "04", title: "Brand Launch", desc: "Everything you need to launch your brand the right way from day one." },
