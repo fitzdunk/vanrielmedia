@@ -1,7 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
-import vmLogo from "@/assets/VM_logo.png";
 import { motion, AnimatePresence } from "framer-motion";
 
 const navLinks = [
@@ -19,8 +18,8 @@ const Navbar = () => {
     <nav className="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-background/50 border-b border-border/50">
       <div className="container mx-auto px-6 flex items-center justify-between h-16">
         {/* Logo */}
-        <Link to="/" className="flex items-center">
-          <img src={vmLogo} alt="Vanriel Media" className="h-10" />
+        <Link to="/" className="font-display font-black text-lg tracking-[-0.03em] text-foreground">
+          VANRIEL
         </Link>
 
         {/* Desktop Links */}
