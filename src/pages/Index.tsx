@@ -171,35 +171,6 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Portfolio Preview */}
-      <section className="py-[20vh] border-t border-border">
-        <div className="container mx-auto px-6">
-          <SectionReveal>
-            <p className="section-label mb-4">04 / Work</p>
-            <h2 className="font-display font-black text-4xl md:text-5xl tracking-[-0.03em] leading-[1.1] mb-16">
-              Selected Work
-            </h2>
-          </SectionReveal>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            {[caseStudy1, caseStudy2, caseStudy3].map((img, i) => (
-              <SectionReveal key={i} delay={i * 0.1}>
-                <Link to="/case-studies" className="group relative overflow-hidden block aspect-[4/3]">
-                  <img src={img} alt={`Case study ${i + 1}`} className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" />
-                  <div className="absolute inset-0 bg-background/40 group-hover:bg-background/20 transition-colors duration-500" />
-                </Link>
-              </SectionReveal>
-            ))}
-          </div>
-          <SectionReveal delay={0.3}>
-            <div className="text-center mt-12">
-              <Button variant="hero-outline" size="lg" asChild>
-                <Link to="/case-studies">View Case Studies</Link>
-              </Button>
-            </div>
-          </SectionReveal>
-        </div>
-      </section>
-
       {/* Founder */}
       <section className="py-[20vh] border-t border-border">
         <div className="container mx-auto px-6">
