@@ -7,7 +7,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Index from "./pages/Index.tsx";
 import Services from "./pages/Services.tsx";
-import CaseStudies from "./pages/CaseStudies.tsx";
+
 import About from "./pages/About.tsx";
 import BookCall from "./pages/BookCall.tsx";
 import NotFound from "./pages/NotFound.tsx";
