@@ -3,9 +3,6 @@ import { Button } from "@/components/ui/button";
 import SectionReveal from "@/components/SectionReveal";
 import heroBg from "@/assets/hero-bg.jpg";
 import founderImg from "@/assets/founder.jpg";
-import caseStudy1 from "@/assets/case-study-1.jpg";
-import caseStudy2 from "@/assets/case-study-2.jpg";
-import caseStudy3 from "@/assets/case-study-3.jpg";
 import { ArrowRight } from "lucide-react";
 
 const services = [
