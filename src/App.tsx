@@ -7,7 +7,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Index from "./pages/Index.tsx";
 import Services from "./pages/Services.tsx";
-import CaseStudies from "./pages/CaseStudies.tsx";
+
 import About from "./pages/About.tsx";
 import BookCall from "./pages/BookCall.tsx";
 import NotFound from "./pages/NotFound.tsx";
@@ -24,7 +24,7 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/services" element={<Services />} />
-          <Route path="/case-studies" element={<CaseStudies />} />
+          
           <Route path="/about" element={<About />} />
           <Route path="/book" element={<BookCall />} />
           <Route path="*" element={<NotFound />} />
