@@ -42,7 +42,7 @@ const Index = () => {
           </SectionReveal>
           <SectionReveal delay={0.2}>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-12 leading-relaxed">
-              Founded by Jamaican Olympic Medalist Fitzroy Dunkley — Vanriel Media helps athletes and entrepreneurs build audiences, attract opportunities, and turn content into revenue.
+              Founded by Jamaican Olympic Medalist Fitzroy Dunkley. Vanriel Media helps athletes and entrepreneurs build audiences, attract opportunities, and turn content into revenue.
             </p>
           </SectionReveal>
           <SectionReveal delay={0.3}>
