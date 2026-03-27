@@ -8,17 +8,17 @@ import { ArrowRight } from "lucide-react";
 const services = [
   { num: "01", title: "Content Shoot Day", desc: "One focused shoot day that gives you weeks of professional content across every platform." },
   { num: "02", title: "Monthly Content Engine", desc: "A done-for-you content system that keeps your brand growing every single month." },
-  { num: "03", title: "Social Media Growth", desc: "Full account management built to grow your following and turn attention into opportunity." },
+  { num: "03", title: "Social Media Content Management", desc: "Full account management built to grow your following and turn attention into opportunity." },
   { num: "04", title: "Brand Launch Package", desc: "Everything you need to launch your brand the right way from day one." },
   { num: "05", title: "Event Media Coverage", desc: "Professional coverage that turns your event into content that keeps working long after the day is over." },
 ];
 
 const authorityPoints = [
   { title: "Founded by an Olympic medalist", desc: "Fitzroy Dunkley represented Jamaica on the world stage — he knows what it takes to compete at the highest level, and builds brands the same way." },
-  { title: "Proven experience growing large digital audiences", desc: "Built a 100K+ following across platforms by creating content that actually connects — not just content that posts." },
+  { title: "Proven experience creating content that attracts large digital audiences", desc: "Built a 100K+ following across platforms by creating content that actually connects — not just content that posts." },
   { title: "Professional media production", desc: "Studio-quality video, graphics, and storytelling tailored to each platform." },
   { title: "Strategic storytelling for modern platforms", desc: "Every piece of content has a purpose — to grow your audience, build your credibility, or drive revenue." },
-  { title: "Built to grow attention and revenue", desc: "We don't measure success in likes. We measure it in followers gained, deals closed, and NIL opportunities unlocked." },
+  { title: "Built to create content that attracts opportunity", desc: "We don't measure success in likes. We measure it in the quality of content we create and the opportunities it helps unlock." },
 ];
 
 const Index = () => {
@@ -118,8 +118,8 @@ const Index = () => {
           </SectionReveal>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              { title: "Athletes", desc: "Build your personal brand, grow your audience, and attract sponsorship opportunities." },
-              { title: "Entrepreneurs", desc: "Turn your expertise into content that builds authority and attracts customers." },
+              { title: "Athletes", desc: "Build your personal brand with content that positions you to attract sponsorship and NIL opportunities." },
+              { title: "Entrepreneurs", desc: "Turn your expertise into content that builds authority and attracts the right opportunities." },
               { title: "Businesses", desc: "Scale your brand with high-quality media and social storytelling." },
             ].map((item, i) => (
               <SectionReveal key={i} delay={i * 0.1}>

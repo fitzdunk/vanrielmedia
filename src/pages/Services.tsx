@@ -20,9 +20,9 @@ const services = [
   },
   {
     num: "03",
-    title: "Social Media Growth Management",
+    title: "Social Media Content Management",
     price: "$2,000 – $5,000/mo",
-    desc: "We manage your content strategy, editing, posting, and optimization across platforms. Built for athletes and entrepreneurs who want to grow a real audience that converts into deals, partnerships, and revenue.",
+    desc: "We manage your content strategy, editing, posting, and optimization across platforms. Built for athletes and entrepreneurs who want a consistent, professional presence that positions them for deals, partnerships, and opportunities.",
     includes: ["Content strategy", "Editing", "Growth optimization", "Brand positioning"],
   },
   {
