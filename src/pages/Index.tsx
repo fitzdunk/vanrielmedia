@@ -118,8 +118,8 @@ const Index = () => {
           </SectionReveal>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              { title: "Athletes", desc: "Build your personal brand, grow your audience, and attract sponsorship opportunities." },
-              { title: "Entrepreneurs", desc: "Turn your expertise into content that builds authority and attracts customers." },
+              { title: "Athletes", desc: "Build your personal brand with content that positions you to attract sponsorship and NIL opportunities." },
+              { title: "Entrepreneurs", desc: "Turn your expertise into content that builds authority and attracts the right opportunities." },
               { title: "Businesses", desc: "Scale your brand with high-quality media and social storytelling." },
             ].map((item, i) => (
               <SectionReveal key={i} delay={i * 0.1}>
