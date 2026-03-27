@@ -39,8 +39,8 @@ const Footer = () => {
             <p className="section-label mb-4">Connect</p>
             <div className="flex flex-col gap-3 text-sm text-muted-foreground">
               <span>Atlanta, Georgia</span>
-              <a href="mailto:hello@vanrielmedia.com" className="hover:text-foreground transition-colors">
-                hello@vanrielmedia.com
+              <a href="mailto:vanrielmedia@gmail.com" className="hover:text-foreground transition-colors">
+                vanrielmedia@gmail.com
               </a>
             </div>
           </div>
