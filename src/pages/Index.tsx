@@ -64,7 +64,7 @@ const Index = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
             {[
               { stat: "200K+", label: "Social Followers" },
-              { stat: "Olympic", label: "Athlete & Coach" },
+              { stat: "Olympic", label: "Athlete and Entrepreneur" },
               { stat: "Fortune 100", label: "Consulting Experience" },
             ].map((item, i) => (
               <SectionReveal key={i} delay={i * 0.1}>
