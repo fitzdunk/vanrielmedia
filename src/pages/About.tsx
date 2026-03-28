@@ -37,7 +37,7 @@ const AboutPage = () => {
                   The founder's background as an Olympic medalist and business consultant provides a unique understanding of both performance and business strategy.
                 </p>
                 <p>
-                  This combination allows Vanriel Media to help clients grow attention and turn it into real opportunities — from sponsorship deals to customer acquisition to market leadership.
+                  This combination allows Vanriel Media to help clients grow attention and turn it into real opportunities, from sponsorship deals to customer acquisition to market leadership.
                 </p>
               </div>
             </SectionReveal>
