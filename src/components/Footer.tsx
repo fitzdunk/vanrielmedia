@@ -20,7 +20,6 @@ const Footer = () => {
               {[
                 { label: "Home", href: "/" },
                 { label: "Services", href: "/services" },
-                { label: "Case Studies", href: "/case-studies" },
                 { label: "About", href: "/about" },
                 { label: "Book a Call", href: "/book" },
               ].map((link) => (
