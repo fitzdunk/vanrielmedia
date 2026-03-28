@@ -14,10 +14,10 @@ const services = [
 ];
 
 const authorityPoints = [
-  { title: "Founded by an Olympic medalist", desc: "Fitzroy Dunkley represented Jamaica on the world stage — he knows what it takes to compete at the highest level, and builds brands the same way." },
-  { title: "Proven experience creating content that attracts large digital audiences", desc: "Built a 100K+ following across platforms by creating content that actually connects — not just content that posts." },
+  { title: "Founded by an Olympic medalist", desc: "Fitzroy Dunkley represented Jamaica on the world stage. He knows what it takes to compete at the highest level, and builds brands the same way." },
+  { title: "Proven experience creating content that attracts large digital audiences", desc: "Built a 200K+ following across platforms by creating content that actually connects, not just content that posts." },
   { title: "Professional media production", desc: "Studio-quality video, graphics, and storytelling tailored to each platform." },
-  { title: "Strategic storytelling for modern platforms", desc: "Every piece of content has a purpose — to grow your audience, build your credibility, or drive revenue." },
+  { title: "Strategic storytelling for modern platforms", desc: "Every piece of content has a purpose: to grow your audience, build your credibility, or drive revenue." },
   { title: "Built to create content that attracts opportunity", desc: "We don't measure success in likes. We measure it in the quality of content we create and the opportunities it helps unlock." },
 ];
 
