@@ -40,7 +40,7 @@ const Index = () => {
       {/* Hero */}
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
-          <img src={heroBg} alt="Fitzroy Dunkley with Olympic silver medal" className="w-full h-full object-cover object-[center_20%] grayscale opacity-30" />
+          <img src={heroBg} alt="Fitzroy Dunkley biting his Olympic silver medal in Jamaica Puma kit" className="w-full h-full object-cover object-[center_20%] grayscale opacity-30" />
           <div className="absolute inset-0 bg-gradient-radial from-transparent via-background/60 to-background" />
           <div className="absolute inset-0 bg-background/40" />
         </div>
