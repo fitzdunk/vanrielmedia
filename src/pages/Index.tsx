@@ -25,6 +25,18 @@ const authorityPoints = [
 const Index = () => {
   return (
     <div className="grain-overlay">
+      <Helmet>
+        <title>Vanriel Media | High-Performance Brand Growth & Media Production</title>
+        <meta name="description" content="Vanriel Media creates content for athletes, entrepreneurs, and businesses looking to attract brand deals, partnerships, and opportunities. Founded by Jamaican Olympic medalist Fitzroy Dunkley." />
+        <meta property="og:title" content="Vanriel Media | High-Performance Brand Growth & Media Production" />
+        <meta property="og:description" content="Vanriel Media creates content for athletes, entrepreneurs, and businesses looking to attract brand deals, partnerships, and opportunities. Founded by Jamaican Olympic medalist Fitzroy Dunkley." />
+        <meta property="og:type" content="website" />
+        <meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/88fb8cc4-3867-48cd-a55f-8aa958419195/id-preview-cf96a039--743d83c2-7864-4d94-bec9-2c9d2f51c4d3.lovable.app-1773769359528.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Vanriel Media | High-Performance Brand Growth & Media Production" />
+        <meta name="twitter:description" content="Vanriel Media creates content for athletes, entrepreneurs, and businesses looking to attract brand deals, partnerships, and opportunities. Founded by Jamaican Olympic medalist Fitzroy Dunkley." />
+        <meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/88fb8cc4-3867-48cd-a55f-8aa958419195/id-preview-cf96a039--743d83c2-7864-4d94-bec9-2c9d2f51c4d3.lovable.app-1773769359528.png" />
+      </Helmet>
       {/* Hero */}
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">

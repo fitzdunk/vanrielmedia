@@ -38,7 +38,7 @@ const AboutPage = () => {
         <div className="container mx-auto px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <SectionReveal>
-              <img src={founderImg} alt="Founder of Vanriel Media" className="w-full aspect-[3/4] object-cover grayscale" />
+              <img src={founderImg} alt="Fitzroy Dunkley, Jamaican Olympic silver medalist and founder of Vanriel Media" className="w-full aspect-[3/4] object-cover grayscale" />
             </SectionReveal>
             <SectionReveal delay={0.15}>
               <p className="section-label mb-6">Our Story</p>
