@@ -7,6 +7,18 @@ import founderImg from "@/assets/founder.jpg";
 const AboutPage = () => {
   return (
     <div className="grain-overlay pt-16">
+      <Helmet>
+        <title>About | Vanriel Media</title>
+        <meta name="description" content="Learn about Vanriel Media, founded by Jamaican Olympic silver medalist Fitzroy Dunkley. We help athletes, entrepreneurs, and businesses build powerful brands through strategic media and storytelling." />
+        <meta property="og:title" content="About | Vanriel Media" />
+        <meta property="og:description" content="Learn about Vanriel Media, founded by Jamaican Olympic silver medalist Fitzroy Dunkley. Strategic media and storytelling for athletes and entrepreneurs." />
+        <meta property="og:type" content="website" />
+        <meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/88fb8cc4-3867-48cd-a55f-8aa958419195/id-preview-cf96a039--743d83c2-7864-4d94-bec9-2c9d2f51c4d3.lovable.app-1773769359528.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="About | Vanriel Media" />
+        <meta name="twitter:description" content="Learn about Vanriel Media, founded by Jamaican Olympic silver medalist Fitzroy Dunkley. Strategic media and storytelling for athletes and entrepreneurs." />
+        <meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/88fb8cc4-3867-48cd-a55f-8aa958419195/id-preview-cf96a039--743d83c2-7864-4d94-bec9-2c9d2f51c4d3.lovable.app-1773769359528.png" />
+      </Helmet>
       <section className="py-[15vh] border-b border-border">
         <div className="container mx-auto px-6">
           <SectionReveal>
