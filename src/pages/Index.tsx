@@ -61,7 +61,7 @@ const Index = () => {
           <SectionReveal delay={0.3}>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button variant="hero" size="lg" asChild>
-                <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Book a Strategy Call</Link>
+                <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Book a Strategy Call</a>
               </Button>
               <Button variant="hero-outline" size="lg" asChild>
                 <Link to="/services">View Our Services</Link>
@@ -174,7 +174,7 @@ const Index = () => {
             <div className="text-center mt-16">
               <p className="text-muted-foreground mb-6">Not sure which service is right for you?</p>
               <Button variant="hero" size="lg" asChild>
-                <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Book a Strategy Call</Link>
+                <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Book a Strategy Call</a>
               </Button>
             </div>
           </SectionReveal>
@@ -196,7 +196,7 @@ const Index = () => {
           </SectionReveal>
           <SectionReveal delay={0.2}>
             <Button variant="hero" size="lg" asChild>
-              <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Book a Strategy Call</Link>
+              <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Book a Strategy Call</a>
             </Button>
           </SectionReveal>
         </div>
@@ -218,7 +218,7 @@ const Index = () => {
                 I'm Fitzroy Dunkley, a Jamaican Olympic Silver Medalist, LSU alumnus, and founder of Vanriel Media. I spent years competing at the highest level representing Jamaica and Puma on the world stage. When my athletic career ended, I took everything I learned about performance, discipline, and storytelling and applied it to building brands online. I've grown my own audience to 200K+ followers, consulted for Fortune 100 companies, and hosted Roots and Records, a podcast covering track, culture, and everything in between. I built Vanriel Media because I know what athletes and entrepreneurs need: not just content, but content that actually moves the needle.
               </p>
               <Button variant="hero-outline" asChild>
-                <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Book a Strategy Call</Link>
+                <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Book a Strategy Call</a>
               </Button>
             </SectionReveal>
           </div>
@@ -241,10 +241,10 @@ const Index = () => {
           <SectionReveal delay={0.2}>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button variant="hero" size="lg" asChild>
-                <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Book a Strategy Call</Link>
+                <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Book a Strategy Call</a>
               </Button>
               <Button variant="hero-outline" size="lg" asChild>
-                <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Get a Quote</Link>
+                <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Get a Quote</a>
               </Button>
             </div>
           </SectionReveal>

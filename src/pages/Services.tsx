@@ -117,10 +117,10 @@ const ServicesPage = () => {
           <SectionReveal delay={0.1}>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button variant="hero" size="lg" asChild>
-                <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Book a Strategy Call</Link>
+                <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Book a Strategy Call</a>
               </Button>
               <Button variant="hero-outline" size="lg" asChild>
-                <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Get a Quote</Link>
+                <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Get a Quote</a>
               </Button>
             </div>
           </SectionReveal>
