@@ -82,19 +82,31 @@ const Footer = () => {
             <p className="section-label mb-4">Pages</p>
             <div className="flex flex-col gap-3">
               {[
-                { label: "Home", href: "/" },
-                { label: "Services", href: "/services" },
-                { label: "About", href: "/about" },
+                { label: "Home", href: "/", external: false },
+                { label: "Services", href: "/services", external: false },
+                { label: "About", href: "/about", external: false },
                 { label: "Book a Call", href: "https://calendly.com/vanrielmedia/strategy-call", external: true },
-              ].map((link) => (
-                <Link
-                  key={link.href}
-                  to={link.href}
-                  className="text-sm text-muted-foreground hover:text-foreground transition-colors"
-                >
-                  {link.label}
-                </Link>
-              ))}
+              ].map((link) =>
+                link.external ? (
+                  <a
+                    key={link.href}
+                    href={link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+                  >
+                    {link.label}
+                  </a>
+                ) : (
+                  <Link
+                    key={link.href}
+                    to={link.href}
+                    className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+                  >
+                    {link.label}
+                  </Link>
+                )
+              )}
             </div>
           </div>
 
