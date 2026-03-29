@@ -107,7 +107,7 @@ const AboutPage = () => {
           </SectionReveal>
           <SectionReveal delay={0.1}>
             <Button variant="hero" size="lg" asChild>
-              <Link to="/book">Book a Strategy Call</Link>
+              <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Book a Strategy Call</Link>
             </Button>
           </SectionReveal>
         </div>
