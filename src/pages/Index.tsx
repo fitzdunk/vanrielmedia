@@ -207,7 +207,7 @@ const Index = () => {
         <div className="container mx-auto px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-0 lg:gap-0 items-center">
             <SectionReveal className="lg:col-span-7 relative">
-              <img src={founderImg} alt="Founder of Vanriel Media" className="w-full aspect-[3/4] object-cover grayscale" />
+              <img src={founderImg} alt="Fitzroy Dunkley, Jamaican Olympic silver medalist and founder of Vanriel Media" className="w-full aspect-[3/4] object-cover grayscale" />
             </SectionReveal>
             <SectionReveal delay={0.2} className="lg:col-span-5 bg-background p-8 md:p-12 lg:-ml-24 relative z-10">
               <p className="section-label mb-4">05 / Founder</p>

@@ -101,7 +101,7 @@ const BookCallPage = () => {
                       <option value="" className="bg-background">Select a service</option>
                       <option value="content-shoot" className="bg-background">Content Shoot Day</option>
                       <option value="content-engine" className="bg-background">Monthly Content Engine</option>
-                      <option value="social-growth" className="bg-background">Social Media Growth</option>
+                      <option value="social-management" className="bg-background">Social Media Content Management</option>
                       <option value="brand-launch" className="bg-background">Brand Launch Package</option>
                       <option value="event-coverage" className="bg-background">Event Media Coverage</option>
                     </select>
