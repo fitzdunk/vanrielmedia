@@ -85,7 +85,7 @@ const Footer = () => {
                 { label: "Home", href: "/" },
                 { label: "Services", href: "/services" },
                 { label: "About", href: "/about" },
-                { label: "Book a Call", href: "/book" },
+                { label: "Book a Call", href: "https://calendly.com/vanrielmedia/strategy-call", external: true },
               ].map((link) => (
                 <Link
                   key={link.href}
