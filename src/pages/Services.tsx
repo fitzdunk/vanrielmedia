@@ -89,7 +89,7 @@ const ServicesPage = () => {
                 <Button variant="hero-outline" asChild>
                   <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer" className="gap-3">
                     Get a Quote <ArrowRight className="w-4 h-4" />
-                  </Link>
+                  </a>
                 </Button>
               </SectionReveal>
               <SectionReveal delay={0.15} className="lg:col-span-5">
