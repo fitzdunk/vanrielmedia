@@ -60,7 +60,7 @@ const Footer = () => {
               VANRIEL
             </h3>
             <p className="text-muted-foreground text-sm leading-relaxed max-w-md mb-6">
-              High-performance media production and brand growth for athletes, entrepreneurs, and businesses. Founded by an Olympic medalist.
+              Sports-led marketing campaigns connecting destinations and hospitality brands with sport, culture and visitor experiences.
             </p>
             <div className="flex items-center gap-4">
               {socialLinks.map((social) => (
@@ -85,7 +85,7 @@ const Footer = () => {
                 { label: "Home", href: "/", external: false },
                 { label: "Services", href: "/services", external: false },
                 { label: "About", href: "/about", external: false },
-                { label: "Book a Call", href: "https://calendly.com/vanrielmedia/strategy-call", external: true },
+                { label: "Discuss a campaign", href: "https://calendly.com/vanrielmedia/strategy-call", external: true },
               ].map((link) =>
                 link.external ? (
                   <a
