@@ -42,7 +42,7 @@ const Navbar = () => {
         {/* CTA */}
         <div className="hidden md:flex items-center gap-3">
           <Button variant="hero" size="sm" asChild>
-            <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Book a Strategy Call</a>
+            <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer">Discuss a campaign</a>
           </Button>
         </div>
 
@@ -79,7 +79,7 @@ const Navbar = () => {
                 </Link>
               ))}
               <Button variant="hero" size="sm" asChild>
-                <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer" onClick={() => setMobileOpen(false)}>Book a Strategy Call</a>
+                <a href="https://calendly.com/vanrielmedia/strategy-call" target="_blank" rel="noopener noreferrer" onClick={() => setMobileOpen(false)}>Discuss a campaign</a>
               </Button>
             </div>
           </motion.div>
