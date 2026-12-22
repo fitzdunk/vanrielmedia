@@ -60,7 +60,7 @@ const Footer = () => {
               VANRIEL
             </h3>
             <p className="text-muted-foreground text-sm leading-relaxed max-w-md mb-6">
-              Sports-led marketing campaigns connecting destinations and hospitality brands with sport, culture and visitor experiences.
+              Event strategy, concept development and managed delivery for destinations and hospitality brands with a sporting event coming to their city.
             </p>
             <div className="flex items-center gap-4">
               {socialLinks.map((social) => (
