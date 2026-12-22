@@ -28,7 +28,7 @@ const serviceLayers = [
     title: "Managed delivery",
     description: "Once the direction is agreed, we develop the concept and manage the work end to end, bringing in production specialists and on-camera talent to execute.",
     services: [
-      ["Content production", "Concept and creative development, with production coordination from the brief through final delivery. The format follows the destination’s opportunity and the audience it needs to reach."],
+      ["Campaign production", "Concept and creative development, with production coordination from the brief through final delivery. The format follows the destination’s opportunity and the audience it needs to reach."],
       ["Distribution planning", "A publishing plan for the destination’s channels and partners, with any additional distribution scoped around the audience and the event."],
       ["Performance reporting", "An agreed measurement plan and a final report showing what the work reached, how it performed against the objectives, and what to carry forward."],
     ],
@@ -143,7 +143,6 @@ export default function Index() {
                 <li><WorkLink href={campaignLinks.jamaicaHouse}>Jamaica House in Paris</WorkLink></li>
                 <li><WorkLink href={campaignLinks.podcastClip}>Roots &amp; Records: podcast clip</WorkLink></li>
               </ul>
-              <p className="proof-placeholders">[Client quote to be supplied, with approved name and title.]</p>
             </div>
           </div>
         </SectionReveal>
