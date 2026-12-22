@@ -40,17 +40,19 @@ export default function Index() {
       <meta property="og:type" content="website" />
       <meta name="twitter:card" content="summary" />
     </Helmet>
-    <section className="min-h-[85vh] flex items-center border-b border-border">
-      <div className="container mx-auto px-6 pt-40 pb-24">
+    <section className="hero-scene min-h-[85vh] flex items-center border-b border-border">
+      <div className="hero-image" aria-hidden="true"><img src={destinationImg} alt="" fetchPriority="high" /></div>
+      <div className="hero-lines" aria-hidden="true" />
+      <div className="container mx-auto px-6 pt-40 pb-24 relative z-10">
         <SectionReveal>
           <p className="section-label mb-8">Sports. Culture. Destination.</p>
-          <h1 className="display-heading text-[clamp(2.5rem,7vw,6.5rem)] max-w-5xl mb-8">Sport brings the audience.<br />We bring your destination into the story.</h1>
+          <h1 className="display-heading text-[clamp(2.5rem,7vw,6.5rem)] max-w-5xl mb-8">Sport brings the audience.<br /><span className="hero-emphasis">We bring your destination into the story.</span></h1>
           <p className="text-lg text-muted-foreground max-w-2xl mb-10 leading-relaxed">We help destinations with a sporting event coming to their city turn that event into visitors, attention and a reason to return, through strategy, concept development and managed delivery.</p>
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6"><CampaignButton /><a href="#work" className="underline underline-offset-4">Explore our JTB campaign</a></div>
         </SectionReveal>
       </div>
     </section>
-    <section className="py-24 border-b border-border">
+    <section className="opportunity-section py-24 border-b border-border">
       <div className="container mx-auto px-6">
         <SectionReveal>
           <p className="section-label mb-4">The opportunity</p>
@@ -60,21 +62,21 @@ export default function Index() {
         </SectionReveal>
       </div>
     </section>
-    <section id="services" className="py-24 scroll-mt-20">
+    <section id="services" className="services-section py-24 scroll-mt-20">
       <div className="container mx-auto px-6">
         <SectionReveal><p className="section-label mb-4">The offering</p><h2 className="font-display font-black text-4xl md:text-5xl mb-6">From the idea to the final report.</h2><p className="text-muted-foreground max-w-2xl leading-relaxed mb-12">For tourism boards, visitor bureaus, city sports commissions and hospitality brands with an event coming to their city, of any size, anywhere. We help you work out how the event can serve your destination, then manage the people and work needed to make it happen.</p></SectionReveal>
-        <div className="grid md:grid-cols-2 gap-8">{serviceLayers.map((layer)=><SectionReveal key={layer.title}>
-          <div className="border-t border-border pt-6">
+        <div className="grid md:grid-cols-2 gap-8">{serviceLayers.map((layer)=><SectionReveal key={layer.title} className="service-panel">
+          <div className="service-panel-inner">
             <h3 className="font-display font-bold text-2xl mb-3">{layer.title}</h3>
             <p className="text-muted-foreground leading-relaxed mb-8">{layer.description}</p>
-            <div className="space-y-8">{layer.services.map(([title, description])=><div key={title}>
+            <div className="space-y-8 service-details">{layer.services.map(([title, description])=><div key={title}>
               <h4 className="font-display font-bold text-xl mb-3">{title}</h4>
               <p className="text-muted-foreground leading-relaxed">{description}</p>
             </div>)}</div>
           </div>
         </SectionReveal>)}</div>
         <SectionReveal>
-          <div id="assessment" className="border-t border-border mt-16 pt-10 scroll-mt-24">
+          <div id="assessment" className="assessment-panel mt-16 scroll-mt-24">
             <p className="section-label mb-4">Start with one event</p>
             <h3 className="font-display font-bold text-3xl mb-6">Event assessment and concept plan</h3>
             <p className="text-muted-foreground max-w-3xl leading-relaxed mb-6">A fixed-scope assessment of one upcoming event gives your team a defined first piece of work to approve. We look at the event, the people following it and your destination’s goals, then recommend where to focus before you commit to delivery.</p>
@@ -84,11 +86,11 @@ export default function Index() {
         </SectionReveal>
       </div>
     </section>
-    <section id="work" className="py-24 bg-card border-y border-border scroll-mt-20">
+    <section id="work" className="work-section py-24 bg-card border-y border-border scroll-mt-20">
       <div className="container mx-auto px-6">
         <SectionReveal><p className="section-label mb-4">Featured engagement</p><h2 className="font-display font-black text-4xl md:text-5xl mb-6">Jamaica Tourist Board</h2><p className="text-xl max-w-3xl leading-relaxed mb-12">One campaign across three countries, connecting Jamaica’s athletic story with its culture and tourism experiences through a different sporting moment in each place.</p></SectionReveal>
         <SectionReveal>
-          <div className="max-w-3xl mb-12">
+          <div className="case-brief max-w-3xl mb-12">
             <h3 className="font-display font-bold text-2xl mb-4">The brief</h3>
             <p className="text-muted-foreground leading-relaxed mb-8">Connect the attention around Jamaican athletics in the lead-up to and during the 2024 Olympics with Jamaica as a destination, giving people following the sport a way into its culture, places and experiences.</p>
             <h3 className="font-display font-bold text-2xl mb-4">The idea</h3>
@@ -99,8 +101,8 @@ export default function Index() {
           ["Kingston", "Alongside the national championships, Roots & Records brought guests into conversations about sport and culture. The podcast gave the campaign a setting in Jamaica itself, connecting the competition with the people and stories behind it."],
           ["Germany", "As athletes prepared for the Olympics in Germany, the campaign followed their sporting preparations alongside the Jamaican food and community experience, carrying the destination story beyond the competition itself."],
           ["Paris", "During the Games, Jamaica House in Paris became the setting for video work showing the Jamaican experience, connecting the attention on the athletes with the culture and hospitality around them."],
-        ].map(([title,desc])=><SectionReveal key={title}><h3 className="font-display font-bold text-2xl mb-4">{title}</h3><p className="text-muted-foreground leading-relaxed">{desc}</p></SectionReveal>)}</div>
-        <div className="grid md:grid-cols-2 gap-8 mt-12">
+        ].map(([title,desc])=><SectionReveal key={title} className="moment-panel"><h3 className="font-display font-bold text-2xl mb-4">{title}</h3><p className="text-muted-foreground leading-relaxed">{desc}</p></SectionReveal>)}</div>
+        <div className="campaign-gallery grid md:grid-cols-2 gap-8 mt-12">
           <figure>
             <img src={destinationImg} alt="Fitzroy Dunkley beside a Visit Jamaica banner at an outdoor athletics venue" loading="lazy" width="1086" height="724" className="w-full aspect-[3/2] object-cover rounded-sm" />
             <figcaption className="text-sm text-muted-foreground mt-3">Bringing destination branding into the sporting environment.</figcaption>
@@ -112,7 +114,7 @@ export default function Index() {
         </div>
         <SectionReveal>
           <p className="text-muted-foreground leading-relaxed mt-12 max-w-3xl"><span className="font-semibold text-foreground">Vanriel’s role:</span> concept, creative development, production coordination and delivery across all three moments, including hosting and coordinating the work needed to bring the campaign to life.</p>
-          <div className="border-t border-border mt-12 pt-8">
+          <div className="results-panel mt-12">
             <p className="section-label mb-4">Reported campaign results</p>
             <p className="text-muted-foreground mb-8">June 23 to August 15, 2024</p>
             <dl className="grid sm:grid-cols-2 gap-8 mb-8">
@@ -121,7 +123,7 @@ export default function Index() {
             </dl>
             <p className="text-muted-foreground leading-relaxed max-w-3xl mb-6">Reported across YouTube, Instagram, Facebook and X. The audience was concentrated in the United States, United Kingdom, Kenya, South Africa and India, with London, New York, Houston, Toronto and Nairobi the top cities.</p>
             <p className="text-muted-foreground leading-relaxed max-w-3xl mb-8">The campaign also recorded 1,090 link clicks, with 141 email sign-ups generated through the Roots &amp; Records podcast giveaways.</p>
-            <div className="border-t border-border pt-6 space-y-4 text-muted-foreground leading-relaxed">
+            <div className="proof-placeholders border-t border-border pt-6 space-y-4 text-muted-foreground leading-relaxed">
               <p>[Client quote to be supplied, with approved name and title.]</p>
               <p>[Roots &amp; Records podcast link to be supplied.]</p>
               <p>[Germany video work link to be supplied.]</p>
@@ -131,12 +133,12 @@ export default function Index() {
         </SectionReveal>
       </div>
     </section>
-    <section id="about" className="py-24 scroll-mt-20">
+    <section id="about" className="founder-section py-24 scroll-mt-20">
       <div className="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-        <img src={founderImg} loading="lazy" alt="Fitzroy Dunkley, founder of Vanriel Media" className="w-full aspect-[4/5] object-cover grayscale" />
+        <img src={founderImg} loading="lazy" alt="Fitzroy Dunkley, founder of Vanriel Media" className="founder-portrait w-full aspect-[4/5] object-cover grayscale" />
         <SectionReveal><p className="section-label mb-4">Led by Fitzroy Dunkley</p><h2 className="font-display font-black text-4xl mb-6">Sports experience.<br />A business perspective.</h2><p className="text-muted-foreground leading-relaxed mb-6">An Olympic silver medalist for Jamaica, former professional athlete and consultant, Fitzroy combines firsthand sports experience with media production, audience development and project execution.</p><p className="text-muted-foreground leading-relaxed">He leads the campaign from concept through delivery, bringing together production specialists and on-camera talent around the brief. Each engagement is scoped to the audience, channels and outcomes that matter to the client.</p><p className="text-muted-foreground leading-relaxed mt-6">The audience he has built is evidence that he understands how sports audiences think; clients buy that judgment and his ability to deliver, rather than access to his channels.</p></SectionReveal>
       </div>
     </section>
-    <section id="contact" className="py-24 border-t border-border bg-card scroll-mt-20"><div className="container mx-auto px-6"><SectionReveal><p className="section-label mb-4">Start a conversation</p><h2 className="font-display font-black text-4xl md:text-5xl mb-6">What’s your next sporting moment?</h2><p className="text-muted-foreground leading-relaxed max-w-xl mb-8">Have a sporting event on the calendar? Ask for an event assessment and concept plan. Tell us the event, the city, the date and what you want it to do for your destination, and we’ll discuss a fixed scope for the assessment and what you’ll receive before any managed delivery begins.</p><div className="flex flex-col sm:flex-row items-start sm:items-center gap-6"><CampaignButton /><a href="mailto:vanrielmedia@gmail.com" className="underline underline-offset-4 break-all">vanrielmedia@gmail.com</a></div></SectionReveal></div></section>
+    <section id="contact" className="contact-section py-24 border-t border-border bg-card scroll-mt-20"><div className="container mx-auto px-6"><SectionReveal><p className="section-label mb-4">Start a conversation</p><h2 className="font-display font-black text-4xl md:text-5xl mb-6">What’s your next sporting moment?</h2><p className="text-muted-foreground leading-relaxed max-w-xl mb-8">Have a sporting event on the calendar? Ask for an event assessment and concept plan. Tell us the event, the city, the date and what you want it to do for your destination, and we’ll discuss a fixed scope for the assessment and what you’ll receive before any managed delivery begins.</p><div className="flex flex-col sm:flex-row items-start sm:items-center gap-6"><CampaignButton /><a href="mailto:vanrielmedia@gmail.com" className="underline underline-offset-4 break-all">vanrielmedia@gmail.com</a></div></SectionReveal></div></section>
   </main>;
 }
