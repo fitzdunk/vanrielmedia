@@ -4,7 +4,7 @@ import { Helmet } from "react-helmet-async";
 import { Button } from "@/components/ui/button";
 import SectionReveal from "@/components/SectionReveal";
 import founderImg from "@/assets/founder.jpg";
-import destinationImg from "@/assets/jtb-destination.jpg";
+const destinationImg = "/campaign-destination.png";
 import podcastImg from "@/assets/jtb-podcast.jpg";
 
 const booking = "https://calendly.com/vanrielmedia/strategy-call";
@@ -41,7 +41,7 @@ export default function Index() {
       <meta name="twitter:card" content="summary" />
     </Helmet>
     <section className="hero-scene min-h-[85vh] flex items-center border-b border-border">
-      <div className="hero-image" aria-hidden="true"><img src={destinationImg} alt="" fetchPriority="high" /></div>
+      <div className="hero-image" aria-hidden="true"><img src={destinationImg} alt="" fetchPriority="high" width="1044" height="1445" /></div>
       <div className="hero-lines" aria-hidden="true" />
       <div className="container mx-auto px-6 pt-40 pb-24 relative z-10">
         <SectionReveal>
@@ -104,11 +104,15 @@ export default function Index() {
         ].map(([title,desc])=><SectionReveal key={title} className="moment-panel"><h3 className="font-display font-bold text-2xl mb-4">{title}</h3><p className="text-muted-foreground leading-relaxed">{desc}</p></SectionReveal>)}</div>
         <div className="campaign-gallery grid md:grid-cols-2 gap-8 mt-12">
           <figure>
-            <img src={destinationImg} alt="Fitzroy Dunkley beside a Visit Jamaica banner at an outdoor athletics venue" loading="lazy" width="1086" height="724" className="w-full aspect-[3/2] object-cover rounded-sm" />
-            <figcaption className="text-sm text-muted-foreground mt-3">Bringing destination branding into the sporting environment.</figcaption>
+            <img src="/campaign-paris-interview.png" alt="Fitzroy Dunkley interviewing a supporter wearing Saint Lucia colours outside a Paris 2024 venue" loading="lazy" width="716" height="1196" className="w-full aspect-[3/4] object-cover rounded-sm" />
+            <figcaption className="text-sm text-muted-foreground mt-3">Conversations with the people following the sport in Paris.</figcaption>
           </figure>
           <figure>
-            <img src={podcastImg} alt="Fitzroy Dunkley hosting a seated podcast conversation with two guests holding microphones" loading="lazy" width="1086" height="724" className="w-full aspect-[3/2] object-cover rounded-sm" />
+            <img src="/campaign-trackside-interview.png" alt="Fitzroy Dunkley holding a microphone for a spectator in a Jamaica shirt beside an athletics track" loading="lazy" width="716" height="1196" className="w-full aspect-[3/4] object-cover object-[50%_65%] rounded-sm" />
+            <figcaption className="text-sm text-muted-foreground mt-3">Sport, food and community, captured beside the track.</figcaption>
+          </figure>
+          <figure className="md:col-span-2">
+            <img src={podcastImg} alt="Fitzroy Dunkley hosting a seated podcast conversation with two guests holding microphones" loading="lazy" width="1086" height="724" className="w-full aspect-[3/2] md:aspect-[2/1] max-h-[32rem] object-cover rounded-sm" />
             <figcaption className="text-sm text-muted-foreground mt-3">Roots &amp; Records: original conversations connecting sport and culture.</figcaption>
           </figure>
         </div>
