@@ -4,7 +4,7 @@ import { Helmet } from "react-helmet-async";
 import { Button } from "@/components/ui/button";
 import SectionReveal from "@/components/SectionReveal";
 import founderImg from "@/assets/founder.jpg";
-const destinationImg = "/campaign-destination.png";
+const destinationImg = "/campaign-destination.webp";
 import podcastImg from "@/assets/jtb-podcast.jpg";
 
 const campaignLinks = {
@@ -46,10 +46,18 @@ export default function Index() {
       <meta property="og:title" content="Vanriel Media | Sports-led Destination Marketing" />
       <meta property="og:description" content="We help destinations turn an upcoming sporting event into visitors, attention and a reason to return." />
       <meta property="og:type" content="website" />
-      <meta name="twitter:card" content="summary" />
+      <meta property="og:url" content="https://vanrielmedia.com/" />
+      <meta property="og:image" content="https://vanrielmedia.com/social-preview.jpg" />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta property="og:image:type" content="image/jpeg" />
+      <meta property="og:image:alt" content="Vanriel Media. Sport brings the audience. We bring your destination into the story." />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:image" content="https://vanrielmedia.com/social-preview.jpg" />
+      <meta name="twitter:image:alt" content="Vanriel Media. Sport brings the audience. We bring your destination into the story." />
     </Helmet>
     <section className="hero-scene min-h-[85vh] flex items-center border-b border-border">
-      <div className="hero-image" aria-hidden="true"><img src={destinationImg} alt="" fetchPriority="high" width="1044" height="1445" /></div>
+      <div className="hero-image" aria-hidden="true"><img src={destinationImg} alt="" fetchPriority="high" width="1042" height="1444" /></div>
       <div className="hero-lines" aria-hidden="true" />
       <div className="container mx-auto px-6 pt-40 pb-24 relative z-10">
         <SectionReveal>
@@ -112,11 +120,11 @@ export default function Index() {
         ].map(([title,desc])=><SectionReveal key={title} className="moment-panel"><h3 className="font-display font-bold text-2xl mb-4">{title}</h3><p className="text-muted-foreground leading-relaxed">{desc}</p></SectionReveal>)}</div>
         <div className="campaign-gallery grid md:grid-cols-2 gap-8 mt-12">
           <figure>
-            <a href={campaignLinks.interview} target="_blank" rel="noopener noreferrer" aria-label="Watch the Paris interview on Instagram" className="block"><img src="/campaign-paris-interview.png" alt="Fitzroy Dunkley interviewing a supporter wearing Saint Lucia colours outside a Paris 2024 venue" loading="lazy" width="716" height="1196" className="w-full aspect-[3/4] object-cover rounded-sm" /></a>
+            <a href={campaignLinks.interview} target="_blank" rel="noopener noreferrer" aria-label="Watch the Paris interview on Instagram" className="block"><img src="/campaign-paris-interview.webp" alt="Fitzroy Dunkley interviewing a supporter wearing Saint Lucia colours outside a Paris 2024 venue" loading="lazy" width="716" height="1196" className="w-full aspect-[3/4] object-cover rounded-sm" /></a>
             <figcaption className="text-sm text-muted-foreground mt-3">Conversations with the people following the sport in Paris. <WorkLink href={campaignLinks.interview}>Watch the interview</WorkLink></figcaption>
           </figure>
           <figure>
-            <a href={campaignLinks.germany} target="_blank" rel="noopener noreferrer" aria-label="Watch the Germany reel on Instagram" className="block"><img src="/campaign-trackside-interview.png" alt="Fitzroy Dunkley holding a microphone for a spectator in a Jamaica shirt beside an athletics track" loading="lazy" width="716" height="1196" className="w-full aspect-[3/4] object-cover object-[50%_65%] rounded-sm" /></a>
+            <a href={campaignLinks.germany} target="_blank" rel="noopener noreferrer" aria-label="Watch the Germany reel on Instagram" className="block"><img src="/campaign-trackside-interview.webp" alt="Fitzroy Dunkley holding a microphone for a spectator in a Jamaica shirt beside an athletics track" loading="lazy" width="716" height="1196" className="w-full aspect-[3/4] object-cover object-[50%_65%] rounded-sm" /></a>
             <figcaption className="text-sm text-muted-foreground mt-3">Sport, food and community, captured beside the track in Germany. <WorkLink href={campaignLinks.germany}>Watch the Germany reel</WorkLink></figcaption>
           </figure>
           <figure className="md:col-span-2">

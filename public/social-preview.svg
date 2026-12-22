@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#080808"/><stop offset="1" stop-color="#252525"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<path d="M64 130H1136M64 518H1136" stroke="#454545" stroke-width="1"/>
+<text x="64" y="86" fill="#fafafa" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="32" letter-spacing="-1">VANRIEL MEDIA</text>
+<text x="1136" y="83" text-anchor="end" fill="#bdbdbd" font-family="Arial,Helvetica,sans-serif" font-size="18">vanrielmedia.com</text>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="64" letter-spacing="-2">
+<text x="64" y="244" fill="#fafafa">Sport brings the audience.</text>
+<text x="64" y="331" fill="#c4c4c4">We bring your destination</text>
+<text x="64" y="418" fill="#c4c4c4">into the story.</text>
+</g>
+<text x="64" y="571" fill="#bdbdbd" font-family="Arial,Helvetica,sans-serif" font-size="22">Event strategy, concept development and managed delivery.</text>
+</svg>
