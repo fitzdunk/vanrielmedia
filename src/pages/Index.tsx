@@ -7,6 +7,14 @@ import founderImg from "@/assets/founder.jpg";
 const destinationImg = "/campaign-destination.png";
 import podcastImg from "@/assets/jtb-podcast.jpg";
 
+const campaignLinks = {
+  germany: "https://www.instagram.com/reel/C9a0T6pI1Bj/",
+  interview: "https://www.instagram.com/reel/C-ODxN1o88G/",
+  jamaicaHouse: "https://www.instagram.com/reel/C-P7kg8opeG/",
+  podcastClip: "https://www.instagram.com/reel/C8nWWa8uHA5/",
+};
+const WorkLink = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-foreground transition-colors">{children}<span className="sr-only"> (opens Instagram in a new tab)</span></a>;
+
 const booking = "https://calendly.com/vanrielmedia/strategy-call";
 const serviceLayers = [
   {
@@ -104,16 +112,16 @@ export default function Index() {
         ].map(([title,desc])=><SectionReveal key={title} className="moment-panel"><h3 className="font-display font-bold text-2xl mb-4">{title}</h3><p className="text-muted-foreground leading-relaxed">{desc}</p></SectionReveal>)}</div>
         <div className="campaign-gallery grid md:grid-cols-2 gap-8 mt-12">
           <figure>
-            <img src="/campaign-paris-interview.png" alt="Fitzroy Dunkley interviewing a supporter wearing Saint Lucia colours outside a Paris 2024 venue" loading="lazy" width="716" height="1196" className="w-full aspect-[3/4] object-cover rounded-sm" />
-            <figcaption className="text-sm text-muted-foreground mt-3">Conversations with the people following the sport in Paris.</figcaption>
+            <a href={campaignLinks.interview} target="_blank" rel="noopener noreferrer" aria-label="Watch the Paris interview on Instagram" className="block"><img src="/campaign-paris-interview.png" alt="Fitzroy Dunkley interviewing a supporter wearing Saint Lucia colours outside a Paris 2024 venue" loading="lazy" width="716" height="1196" className="w-full aspect-[3/4] object-cover rounded-sm" /></a>
+            <figcaption className="text-sm text-muted-foreground mt-3">Conversations with the people following the sport in Paris. <WorkLink href={campaignLinks.interview}>Watch the interview</WorkLink></figcaption>
           </figure>
           <figure>
-            <img src="/campaign-trackside-interview.png" alt="Fitzroy Dunkley holding a microphone for a spectator in a Jamaica shirt beside an athletics track" loading="lazy" width="716" height="1196" className="w-full aspect-[3/4] object-cover object-[50%_65%] rounded-sm" />
-            <figcaption className="text-sm text-muted-foreground mt-3">Sport, food and community, captured beside the track.</figcaption>
+            <a href={campaignLinks.germany} target="_blank" rel="noopener noreferrer" aria-label="Watch the Germany reel on Instagram" className="block"><img src="/campaign-trackside-interview.png" alt="Fitzroy Dunkley holding a microphone for a spectator in a Jamaica shirt beside an athletics track" loading="lazy" width="716" height="1196" className="w-full aspect-[3/4] object-cover object-[50%_65%] rounded-sm" /></a>
+            <figcaption className="text-sm text-muted-foreground mt-3">Sport, food and community, captured beside the track in Germany. <WorkLink href={campaignLinks.germany}>Watch the Germany reel</WorkLink></figcaption>
           </figure>
           <figure className="md:col-span-2">
             <img src={podcastImg} alt="Fitzroy Dunkley hosting a seated podcast conversation with two guests holding microphones" loading="lazy" width="1086" height="724" className="w-full aspect-[3/2] md:aspect-[2/1] max-h-[32rem] object-cover rounded-sm" />
-            <figcaption className="text-sm text-muted-foreground mt-3">Roots &amp; Records: original conversations connecting sport and culture.</figcaption>
+            <figcaption className="text-sm text-muted-foreground mt-3">Roots &amp; Records: original conversations connecting sport and culture. <WorkLink href={campaignLinks.podcastClip}>Watch a podcast clip</WorkLink></figcaption>
           </figure>
         </div>
         <SectionReveal>
@@ -127,11 +135,15 @@ export default function Index() {
             </dl>
             <p className="text-muted-foreground leading-relaxed max-w-3xl mb-6">Reported across YouTube, Instagram, Facebook and X. The audience was concentrated in the United States, United Kingdom, Kenya, South Africa and India, with London, New York, Houston, Toronto and Nairobi the top cities.</p>
             <p className="text-muted-foreground leading-relaxed max-w-3xl mb-8">The campaign also recorded 1,090 link clicks, with 141 email sign-ups generated through the Roots &amp; Records podcast giveaways.</p>
-            <div className="proof-placeholders border-t border-border pt-6 space-y-4 text-muted-foreground leading-relaxed">
-              <p>[Client quote to be supplied, with approved name and title.]</p>
-              <p>[Roots &amp; Records podcast link to be supplied.]</p>
-              <p>[Germany video work link to be supplied.]</p>
-              <p>[Jamaica House, Paris video work link to be supplied.]</p>
+            <div className="border-t border-border pt-6 space-y-4 text-muted-foreground leading-relaxed">
+              <h3 className="font-display font-bold text-xl text-foreground">Watch the work</h3>
+              <ul className="grid sm:grid-cols-2 gap-4" aria-label="Campaign videos on Instagram">
+                <li><WorkLink href={campaignLinks.germany}>Germany: sport, food and community</WorkLink></li>
+                <li><WorkLink href={campaignLinks.interview}>Paris: a conversation with a sports fan</WorkLink></li>
+                <li><WorkLink href={campaignLinks.jamaicaHouse}>Jamaica House in Paris</WorkLink></li>
+                <li><WorkLink href={campaignLinks.podcastClip}>Roots &amp; Records: podcast clip</WorkLink></li>
+              </ul>
+              <p className="proof-placeholders">[Client quote to be supplied, with approved name and title.]</p>
             </div>
           </div>
         </SectionReveal>
